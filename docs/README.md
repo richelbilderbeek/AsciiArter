@@ -11,7 +11,3 @@ tools](https://richelbilderbeek.github.io/tools/).
 ![AsciiArter desktop v7.0](AsciiArter_7_0.png)
 
 ![AsciiArter web v7.0](AsciiArterWeb_7_0.png)
-
-## Links
-
-- [AsciiArter GitHub repository](https://github.com/richelbilderbeek/AsciiArter)

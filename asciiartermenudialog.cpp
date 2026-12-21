@@ -26,7 +26,7 @@ ribi::AsciiArterMenuDialog::AsciiArterMenuDialog()
 int ribi::AsciiArterMenuDialog::ExecuteSpecific(const std::vector<std::string>& argv) noexcept
 {
   const int argc = static_cast<int>(argv.size());
-  if (argc == 1 || argc > 4)
+  if (argc < 3 || argc > 4)
   {
     std::cout << GetHelp() << '\n';
     return 1;
